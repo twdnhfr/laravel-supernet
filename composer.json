@@ -1,0 +1,34 @@
+{
+    "name": "supernet/laravel-client",
+    "description": "Laravel client package for Supernet error tracking",
+    "keywords": [
+        "supernet",
+        "error-tracking",
+        "laravel",
+        "exceptions"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0||^12.0",
+        "illuminate/http": "^11.0||^12.0",
+        "illuminate/support": "^11.0||^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Supernet\\Client\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Supernet\\Client\\SupernetClientServiceProvider"
+            ],
+            "aliases": {
+                "SupernetClient": "Supernet\\Client\\Facades\\SupernetClient"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
