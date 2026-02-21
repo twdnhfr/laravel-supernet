@@ -19,7 +19,7 @@ return [
     | The URL of your Supernet instance API endpoint.
     |
     */
-    'api_url' => env('SUPERNET_API_URL', 'https://supernet.test/api/v1/errors'),
+    'api_url' => env('SUPERNET_API_URL', 'https://supernet.on-forge.com/api/v1/errors'),
 
     /*
     |--------------------------------------------------------------------------

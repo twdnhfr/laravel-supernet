@@ -20,7 +20,7 @@ Add your API key and endpoint to your `.env` file:
 
 ```env
 SUPERNET_API_KEY=your-api-key-here
-SUPERNET_API_URL=https://your-supernet-instance.com/api/v1/errors
+SUPERNET_API_URL=https://supernet.on-forge.com/api/v1/errors
 ```
 
 ## Usage
@@ -46,6 +46,6 @@ try {
 | Option | Default | Description |
 |--------|---------|-------------|
 | `api_key` | `null` | Your Supernet project API key |
-| `api_url` | `https://supernet.test/api/v1/errors` | API endpoint URL |
+| `api_url` | `https://supernet.on-forge.com/api/v1/errors` | API endpoint URL |
 | `environments` | `['production', 'staging']` | Only report from these environments (`['*']` for all) |
 | `report_quietly` | `true` | Silently catch reporting failures |
